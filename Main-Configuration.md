@@ -28,6 +28,13 @@ default value: 2
 
 possible values: 0 - ChatMenu | 1 - CenterMenu | 2 - CenterMenuByKitsuneLab
 
+## EmoteHidePlayers
+> Hide players while emoting/dancing?
+
+default value: 0
+
+possible values: 0 - Show all players while emote/dance | 1 - Hide all enemies | 2 - Hide all teammates | 3 - Hide all players
+
 ## KitsuneMenuDeveloperDisplay
 > Whether to display "Developed by KitsuneLab" in menu. Useful only when EmoteMenuType = 2.
 
