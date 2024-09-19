@@ -63,6 +63,13 @@ default value: true
 
 possible values: true/false
 
+## EmoteGlovesFix
+> Fix gloves showing up mid-air when in emote/dance?
+
+default value: true
+
+possible values: true/false
+
 ## EmoteCooldown
 > Cooldown to give to non-vip players after player emote/dance.
 
