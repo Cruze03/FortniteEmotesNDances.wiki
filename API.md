@@ -56,7 +56,9 @@
 
 `public List<Emote> GetDanceList()`
 
-> It is called when a player tries to play an emote/dance
+> Description = It is called when a player tries to play an emote/dance
+
+> Return = returning HookResult.Handled || HookResult.Stop will stop emote/dance from playing for the player.
 
 `public event OnPlayerEmoteFunc? OnPlayerEmotePre`
 
