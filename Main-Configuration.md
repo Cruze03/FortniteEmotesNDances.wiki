@@ -89,7 +89,7 @@ possible values: any whole number
 
 default value: @css/vip
 
-possible values: any flag
+possible values: any flag or group
 
 ## EmoteCancelButtons
 > Buttons which will cancel emote for player when pressed
@@ -110,7 +110,7 @@ possible values: path of your sound event file
 
 default value: ''
 
-possible values: any flag
+possible values: any flag or group
 
 ## AdminSetEmoteDanceCommandPerm
 > Flag to execute `AdminSetEmoteCommand` & `AdminSetDanceCommand` commands.
