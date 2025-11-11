@@ -42,20 +42,6 @@ default value: true
 
 possible values: true/false
 
-## SmoothCamera
-> Enables smooth camera mode. If set false, camera goes up-n-down along with the emote. Only downside is that this creates one extra `prop_dynamic`.
-
-default value: true
-
-possible values: true/false
-
-## FixedCamera
-> Setting this false will make camera static behind you for thirdperson view. Note: SmoothCamera needs to be true
-
-default value: false
-
-possible values: true/false
-
 ## EmoteFreezePlayer
 > Freeze player when in emote? Note: SmoothCamera needs to be true
 
@@ -130,5 +116,12 @@ possible values: true/false
 > Enable chat triggers to play emote/dance.
 
 default value: true
+
+possible values: true/false
+
+## ForcePlayerVisibility
+> Forces player visibity ontick. Need for plugins like [VIP_RainbowModel](https://github.com/partiusfabaa/cs2-VIPCore/blob/main/VIPCore/modules/VIP_RainbowModel)
+
+default value: false
 
 possible values: true/false
