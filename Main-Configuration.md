@@ -125,3 +125,17 @@ possible values: true/false
 default value: false
 
 possible values: true/false
+
+## CameraBlockObject
+> Blocks camera going through objects
+
+default value: true
+
+possible values: true/false
+
+## CameraMoveable
+> Blocks camera movement overall
+
+default value: true
+
+possible values: true/false
